@@ -31,7 +31,7 @@ The Application should:
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram]()
 ## Testing: Screen Shots
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![Screen Shot](https://github.com/DerekPeacock/VideosConsoleApps15/blob/master/ConsoleAppProject/Images/App01-Test.jpg)
 ## Testing: Black Box (30 Marks)
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
